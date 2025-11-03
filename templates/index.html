@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ site_settings.name_site }}</title>
+</head>
+<body>
+    {% if site_settings %}
+        <img src="{{ site_settings.logo_site.url }}" alt="Логотип" style="max-width: 200px;">
+        <h1>{{ site_settings.name_site }}</h1>
+        <p>{{ site_settings.description_site }}</p>
+        <p>Телефон: {{ site_settings.number_site }}</p>
+        <p>Email: {{ site_settings.email_site }}</p>
+        <p>Адрес: {{ site_settings.locate }}</p>
+    {% else %}
+        <p>Настройки сайта не заданы.</p>
+    {% endif %}
+</body>
+</html>
